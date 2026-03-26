@@ -9,7 +9,15 @@
         android:id="@+id/navigation_home"
         android:name="com.pina.campusinfoapp.HomeFragment"
         android:label="Beranda"
-        tools:layout="@layout/fragment_home" />
+        tools:layout="@layout/fragment_home">
+        <action
+            android:id="@+id/action_navigation_home_to_announcementDetailFragment"
+            app:destination="@id/announcementDetailFragment"
+            app:enterAnim="@anim/slide_in_right"
+            app:exitAnim="@anim/slide_out_left"
+            app:popEnterAnim="@anim/slide_in_left"
+            app:popExitAnim="@anim/slide_out_right" />
+    </fragment>
 
     <fragment
         android:id="@+id/navigation_schedule"
@@ -22,4 +30,17 @@
         android:name="com.pina.campusinfoapp.ProfileFragment"
         android:label="Profil"
         tools:layout="@layout/fragment_profile" />
+
+    <fragment
+        android:id="@+id/announcementDetailFragment"
+        android:name="com.pina.campusinfoapp.AnnouncementDetailFragment"
+        android:label="Detail Pengumuman"
+        tools:layout="@layout/fragment_announcement_detail">
+        <argument
+            android:name="announcementId"
+            app:argType="integer" />
+        <argument
+            android:name="announcement"
+            app:argType="com.pina.campusinfoapp.Announcement" />
+    </fragment>
 </navigation>

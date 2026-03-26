@@ -1,17 +1,17 @@
 plugins {
     alias(libs.plugins.android.application)
     alias(libs.plugins.kotlin.android)
-    alias(libs.plugins.kotlin.compose)
+    id("kotlin-parcelize")
     alias(libs.plugins.navigation.safeargs)
 }
 
 android {
-    namespace = "com.pina.campusinfo"
+    namespace = "com.pina.campusinfoapp"
 
     compileSdk = 35
 
     defaultConfig {
-        applicationId = "com.pina.campusinfo"
+        applicationId = "com.pina.campusinfoapp"
         minSdk = 26
         targetSdk = 35
         versionCode = 1
@@ -40,7 +40,6 @@ android {
     }
 
     buildFeatures {
-        compose = true
         viewBinding = true
     }
 }

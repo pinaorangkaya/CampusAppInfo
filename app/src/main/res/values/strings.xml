@@ -1,5 +1,16 @@
 <resources>
-    <string name="app_name">CampusInfoApp</string>
-    <!-- TODO: Remove or change this placeholder text -->
-    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="app_name">Campus Info</string>
+    <string name="title_home">Beranda</string>
+    <string name="title_schedule">Jadwal Kuliah</string>
+    <string name="title_profile">Profil Mahasiswa</string>
+    <string name="news_latest">Berita Kampus Terbaru</string>
+    <string name="news_detail">Detail Berita</string>
+
+    <string name="dummy_name">Nama: PINA CANTIQ IMOET</string>
+    <string name="dummy_nim">NIM: 105223007</string>
+    <string name="dummy_prodi">Prodi: Teknik Informatika</string>
+
+    <string name="schedule_monday">Senin: Algoritma &amp; Struktur Data (08:00 - 10:30)</string>
+    <string name="schedule_tuesday">Selasa: Pemrograman Android (13:00 - 15:30)</string>
+    <string name="schedule_wednesday">Rabu: Jaringan Komputer (10:00 - 12:30)</string>
 </resources>
